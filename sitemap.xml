@@ -583,12 +583,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://xn--289av8kwmfs4dv2e.store/listings/2026tg11092.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://xn--289av8kwmfs4dv2e.store/listings/2026tg11156.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -932,6 +926,12 @@
   </url>
   <url>
     <loc>https://xn--289av8kwmfs4dv2e.store/listings/2026tg64.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xn--289av8kwmfs4dv2e.store/listings/2026tg65.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
